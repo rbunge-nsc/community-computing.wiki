@@ -1,0 +1,3 @@
+That's **Buildung**. Buildung is a philosophy of education. Danish philosopher Lene Rachel Andersen explains how Buildung as the practice of comprehensive, life-long, adult education has enabled the Scandinavian countries to rate highest on every measure of human happiness year after year. https://eaea.org/wp-content/uploads/2021/09/What-is-bildung.pdf. Happiness sounds good to me! How do we get it through Buildung?
+
+If you have some time, please read the entire document at the link above. But in the US, busy as we are, I'm sure many readers will want to jump right into the action-oriented part. OK, let's do that! Skip now to page 116 and be sure to check out the diagram on page 117. That is the Buildungs Rose.
