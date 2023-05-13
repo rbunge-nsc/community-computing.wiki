@@ -12,7 +12,7 @@ Written for IT specialists who want to try adult education instruction. Gives po
 
 [Making Connections: Group Work in Information Technology](https://openwa.pressbooks.pub/infotechgroups/)
 
-Written for IT students who are trying to figure out how to approach group projects. Based on social and cognitive and social psychology. Helps students form realistic expectations and find strategies to get what they personally need from group assignments. 
+Written for IT students who are trying to figure out how to approach group projects. Based on cognitive and social psychology. Helps students form realistic expectations and find strategies to get what they personally need from group assignments. 
 
 [Civilization and Education: Frameworks to Navigate the Future](https://openwa.pressbooks.pub/worldciv/)
 
