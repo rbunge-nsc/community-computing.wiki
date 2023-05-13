@@ -4,6 +4,8 @@
 
 [California Cloud Workforce](http://cacloudworkforce.org/)
 
+[Jobs for the Future: Building Equitable Pathways](https://www.jff.org/what-we-do/impact-stories/building-equitable-pathways/)
+
 [Microsoft TEALS Program](https://www.microsoft.com/en-us/teals)
 
 [Washington Employers for Racial Equity](https://www.employers4equity.org/coalition-members/)
