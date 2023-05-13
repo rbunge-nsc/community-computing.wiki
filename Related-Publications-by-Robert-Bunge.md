@@ -2,7 +2,7 @@
 
 This wiki features resource links and original essays. Topics include the relationship of the individual to whole systems change, cognition and social change, long-term cultural evolution, and the pedagogy of hope. Among the resources are many environmental, social, and governance (ESG) links related to the information technology industry
 
-[Making Connections: a Study Guide for Information Technology](https://openwa.pressbooks.pub/infotechstudyguide/)
+[Making Connections: A Study Guide for Information Technology](https://openwa.pressbooks.pub/infotechstudyguide/)
 
 [Making Connections: Instructors Guide for Information Technology](https://openwa.pressbooks.pub/infotechteacherguide/)
 
