@@ -1,0 +1,4 @@
+In a neighboring [essay](https://github.com/rbunge-nsc/community-computing/wiki/Community-Computing-and-the-Buildung-Rose), I claimed the title of Bildung Barista. Read that essay for a definition of **Buildung**. My Seattle-based readers will surely know what a barista is. Also, thanks to Seattle's local passion for global franchising, everyone else in the world knows what a barista is too. So what does coffee shop culture have to do with community computing? Pretty much everything.
+
+Think about most of the classes you every took in school. In all honesty, would you not have preferred to cut class and go hang out in a coffee shop instead? Sometimes, you probably did that? Let's explore everything a coffee shop is that normal classrooms are not. Free. Relaxing. Self-paced. Offering choice. Allowing participation. Unhurried. Accepting. 
+
