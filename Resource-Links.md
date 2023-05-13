@@ -6,7 +6,7 @@
 
 [Jobs for the Future: Building Equitable Pathways](https://www.jff.org/what-we-do/impact-stories/building-equitable-pathways/)
 
-[Markle:Rework America Alliance](https://markle.org/alliance/)
+[Markle Foundation: Rework America Alliance](https://markle.org/alliance/)
 
 [Microsoft TEALS Program](https://www.microsoft.com/en-us/teals)
 
