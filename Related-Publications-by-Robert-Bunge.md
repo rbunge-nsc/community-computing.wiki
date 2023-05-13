@@ -8,4 +8,4 @@ This wiki features resource links and original essays. Topics include the relati
 
 [Making Connections: Group Work in Information Technology](https://openwa.pressbooks.pub/infotechgroups/)
 
-[Civilization and Education](https://openwa.pressbooks.pub/worldciv/)
+[Civilization and Education: Frameworks to Navigate the Future](https://openwa.pressbooks.pub/worldciv/)
