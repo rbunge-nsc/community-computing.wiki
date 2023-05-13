@@ -12,4 +12,8 @@
 
 [Microsoft TEALS Program](https://www.microsoft.com/en-us/teals)
 
+[University of Washington iSchool: Digital Youth](https://ischool.uw.edu/research/areas/digital-youth)
+
 [Washington Employers for Racial Equity](https://www.employers4equity.org/coalition-members/)
+
+[Washington Workforce Economic Recovery Plan](https://wtb.wa.gov/economic-recovery/)
