@@ -16,4 +16,4 @@ Written for IT students who are trying to figure out how to approach group proje
 
 [Civilization and Education: Frameworks to Navigate the Future](https://openwa.pressbooks.pub/worldciv/)
 
-The biggest of big pictures! This is my encounter, as an adult educator, with the world of Metamodernism, Integral Theory, Complex Adaptive Systems, World-Systems Theory, global civilization theory on a grand scale. How to save the world through the Dialog of Civilizations, one classroom at a time!
+The biggest of big pictures! This is my encounter, as an adult educator, with the world of Metamodernism, Integral Theory, Complex Adaptive Systems, World-Systems Theory, and Global Civilization theory on a grand scale. How to save the world through the Dialog of Civilizations, one classroom at a time!
