@@ -2,6 +2,8 @@
 
 [Aspen Institute Workforce Education](https://highered.aspeninstitute.org/workforce-education/)
 
+[AWS Skills Centers](https://aws.amazon.com/training/skills-centers/)
+
 [The Beauty and Joy of Computing](https://bjc.berkeley.edu/curriculum/)
 
 [California Cloud Workforce](http://cacloudworkforce.org/)
