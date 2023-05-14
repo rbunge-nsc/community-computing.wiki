@@ -20,6 +20,6 @@
 
 [Washington Employers for Racial Equity](https://www.employers4equity.org/coalition-members/)
 
-[Washington Workforce Board](https://washingtonworkforce.org/about/)
+[Washington Workforce Association](https://washingtonworkforce.org/about/)
 
 [Washington Workforce Economic Recovery Plan](https://wtb.wa.gov/economic-recovery/)
