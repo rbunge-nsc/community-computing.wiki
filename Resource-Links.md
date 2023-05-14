@@ -2,6 +2,8 @@
 
 [Aspen Institute Workforce Education](https://highered.aspeninstitute.org/workforce-education/)
 
+[The Beauty and Joy of Computing](https://bjc.berkeley.edu/curriculum/)
+
 [California Cloud Workforce](http://cacloudworkforce.org/)
 
 [Jobs for the Future: Building Equitable Pathways](https://www.jff.org/what-we-do/impact-stories/building-equitable-pathways/)
