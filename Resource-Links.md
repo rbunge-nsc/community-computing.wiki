@@ -28,4 +28,6 @@
 
 [Washington Workforce Economic Recovery Plan](https://wtb.wa.gov/economic-recovery/)
 
+[Whatcom STEM](https://www.nwwashingtonstem.org/whatcom-stem0f745e87)
+
 [Worksource](https://www.worksourcewa.com/)
