@@ -32,4 +32,6 @@
 
 [Whatcom STEM](https://www.nwwashingtonstem.org/whatcom-stem0f745e87)
 
+[Workforce Development Council](https://www.seakingwdc.org/)
+
 [Worksource](https://www.worksourcewa.com/)
