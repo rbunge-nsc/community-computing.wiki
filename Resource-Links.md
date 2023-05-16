@@ -20,6 +20,8 @@
 
 [Microsoft TEALS Program](https://www.microsoft.com/en-us/teals)
 
+[NADOHE Anti-Racism Framework](https://www.nadohe.org/statements/antiracism-framework)
+
 [Technology Alliance Group NW](https://www.tagnw.org/)
 
 [University of Washington iSchool: Digital Youth](https://ischool.uw.edu/research/areas/digital-youth)
