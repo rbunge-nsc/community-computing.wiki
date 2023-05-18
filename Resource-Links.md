@@ -28,6 +28,8 @@
 
 [Technology Alliance Group NW](https://www.tagnw.org/)
 
+[T-Mobile Next Tech](https://www.t-mobile.com/brand/celebrating-diversity/nexttech-program)
+
 [University of Washington iSchool: Digital Youth](https://ischool.uw.edu/research/areas/digital-youth)
 
 [Washington Employers for Racial Equity](https://www.employers4equity.org/coalition-members/)
