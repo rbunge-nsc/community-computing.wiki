@@ -16,6 +16,8 @@
 
 [Jobs for the Future: Building Equitable Pathways](https://www.jff.org/what-we-do/impact-stories/building-equitable-pathways/)
 
+[Learning Alliance](https://www.mylearningalliance.com/telecommunications-career-progression/)
+
 [Markle Foundation: Rework America Alliance](https://markle.org/alliance/)
 
 [Microsoft Tech Resilience Mentoring](https://metaviewmentors.github.io/mentor-training/msft/tech-resilience-mentoring/index.html)
