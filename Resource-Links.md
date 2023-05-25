@@ -12,6 +12,8 @@
 
 [Career Connect Washington](https://careerconnectwa.org/partners/regional-networks-ccl-coordinators/)
 
+[Digital Skills for All] (http://dsfastudents.org/)
+
 [Forward Together](https://forward-together.org/)
 
 [Jobs for the Future: Building Equitable Pathways](https://www.jff.org/what-we-do/impact-stories/building-equitable-pathways/)
